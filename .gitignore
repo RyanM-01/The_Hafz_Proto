@@ -6,12 +6,30 @@ bin-release/
 
 # Other files and folders
 .settings/
+results/
+thehafz_rag/
+qdrant_db/
+qdrant_db.zip
+*.gguf
+*.safetensors
+*.bin
+*.zip
+
 
 # Executables
 *.swf
 *.air
 *.ipa
 *.apk
+
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+*.log
+.DS_Store
 
 # Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
 # should NOT be excluded as they contain compiler settings and other important
