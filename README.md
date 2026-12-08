@@ -35,6 +35,7 @@ PyTorch: 2.14.1+cu130
 Python: 3.13.16
 GPU VRAM: 14.56 GB
 
+
 ## Instructions
 
 1. Open the notebook in Google Colab and select a GPU runtime.
@@ -61,6 +62,10 @@ GPU VRAM: 14.56 GB
 Generated answers may be incorrect, incomplete, or lack important context. They should not be treated as religious rulings (fatwas).
 
 Always verify answers against the Qur'an, authoritative hadith collections, recognized tafsir works, and qualified Islamic scholars.
+
+## OVERVIEW
+<img width="1920" height="933" alt="Gradio" src="https://github.com/user-attachments/assets/22fea391-017e-4b74-9740-ca2b1f0067fa" />
+
 
 ## License
 This project is licensed under the Apache License 2.0.
